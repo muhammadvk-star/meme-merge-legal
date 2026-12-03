@@ -15,4 +15,4 @@ The App uses Google AdMob to display advertisements. Google AdMob may collect an
 The App is not directed to children under the age of 13.
 
 ## 5. Contact Us
-If you have any questions about this Privacy Policy, contact us at: **[Your Email]**
+If you have any questions about this Privacy Policy, contact us at: **muhammadvkad@gmail.com**
